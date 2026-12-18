@@ -1,1 +1,0 @@
-# SetVisionAI-Sketch-to-Render
